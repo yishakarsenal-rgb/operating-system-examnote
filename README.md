@@ -25,7 +25,7 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 - Detailed explanations for correct/incorrect answers
 - Score tracking and statistics
 
-### ✍️ Short Answer Quiz
+### Short Answer Quiz
 
 - **33 Questions** requiring written responses
 - Sample answers for self-assessment
