@@ -4,31 +4,36 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 
 ## Features
 
-### 📚 Study Notes
+### Study Notes
+
 - **7 Core Units** covering essential Operating Systems concepts
 - Expandable accordion sections for focused learning
 - Color-coded units for visual organization
 - Exam-ready condensed summaries
 
 ### ✅ True/False Quiz
+
 - **35 Questions** covering all 7 units
 - Instant feedback with detailed explanations
 - Progress tracking per unit
 - Randomized question order
 
 ### 📝 Multiple Choice Quiz
+
 - **40 Questions** with 4 options each
 - Unit-specific practice modes
 - Detailed explanations for correct/incorrect answers
 - Score tracking and statistics
 
 ### ✍️ Short Answer Quiz
+
 - **33 Questions** requiring written responses
 - Sample answers for self-assessment
 - Covers conceptual and applied topics
 - Unit-based organization
 
 ### 🎯 Mock Exam
+
 - **Timed exam simulation** (90 minutes)
 - Mixed question types (TF, MC, SA)
 - Real-time progress tracking
@@ -36,6 +41,7 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 - Review mode with explanations
 
 ### 🎨 UI/UX Features
+
 - **Dark/Light mode** with system preference detection
 - **Responsive design** - works on desktop, tablet, mobile
 - **3D animated background** using React Three Fiber
@@ -45,15 +51,15 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 
 ## Tech Stack
 
-| Category | Technologies |
-|----------|--------------|
-| Framework | Next.js 16 (App Router), React 19 |
-| Styling | Tailwind CSS 4, CSS Variables |
-| 3D Graphics | Three.js, React Three Fiber, React Three Drei |
-| UI Components | shadcn/ui, Radix UI, Lucide React |
-| Type Safety | TypeScript 5.7 |
-| Package Manager | pnpm |
-| Analytics | Vercel Analytics |
+| Category        | Technologies                                  |
+| --------------- | --------------------------------------------- |
+| Framework       | Next.js 16 (App Router), React 19             |
+| Styling         | Tailwind CSS 4, CSS Variables                 |
+| 3D Graphics     | Three.js, React Three Fiber, React Three Drei |
+| UI Components   | shadcn/ui, Radix UI, Lucide React             |
+| Type Safety     | TypeScript 5.7                                |
+| Package Manager | pnpm                                          |
+| Analytics       | Vercel Analytics                              |
 
 ## Project Structure
 
@@ -89,6 +95,7 @@ operating-system-exam-prep/
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js 20+
 - pnpm 9+ (recommended) or npm/yarn
 
@@ -138,23 +145,27 @@ pnpm lint
 
 ### Question Bank Statistics
 
-| Type | Count | Coverage |
-|------|-------|----------|
-| True/False | 35 | All 7 units |
-| Multiple Choice | 40 | All 7 units |
-| Short Answer | 33 | All 7 units |
-| **Total** | **108** | **Complete** |
+| Type            | Count   | Coverage     |
+| --------------- | ------- | ------------ |
+| True/False      | 35      | All 7 units  |
+| Multiple Choice | 40      | All 7 units  |
+| Short Answer    | 33      | All 7 units  |
+| **Total**       | **108** | **Complete** |
 
 ## Customization
 
 ### Adding Questions
+
 Edit `lib/os-questions.ts` to add/modify questions. Each question type has its own array:
+
 - `trueFalseQuestions`
 - `multipleChoiceQuestions`
 - `shortAnswerQuestions`
 
 ### Modifying Notes
+
 Edit `lib/os-notes.ts` to update study content. Structure:
+
 ```typescript
 {
   id: "unit-1",
@@ -168,13 +179,16 @@ Edit `lib/os-notes.ts` to update study content. Structure:
 ```
 
 ### Theming
+
 CSS variables in `app/globals.css` control the color scheme:
+
 - `--color-accent-notes` through `--color-accent-exam` for unit colors
 - `--color-primary`, `--color-background`, etc. for base theme
 
 ## Deployment
 
 ### Vercel (Recommended)
+
 ```bash
 # Install Vercel CLI
 pnpm i -g vercel
@@ -184,6 +198,7 @@ vercel
 ```
 
 ### Docker
+
 ```dockerfile
 # Dockerfile
 FROM node:20-alpine
@@ -210,6 +225,7 @@ docker run -p 3000:3000 os-exam-prep
 5. Open a Pull Request
 
 ### Development Guidelines
+
 - Follow existing code style and patterns
 - Add TypeScript types for new features
 - Test on mobile and desktop viewports
