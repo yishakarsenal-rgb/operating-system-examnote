@@ -18,7 +18,7 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 - Progress tracking per unit
 - Randomized question order
 
-### 📝 Multiple Choice Quiz
+### Multiple Choice Quiz
 
 - **40 Questions** with 4 options each
 - Unit-specific practice modes
