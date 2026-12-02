@@ -185,13 +185,11 @@ CSS variables in `app/globals.css` control the color scheme:
 - `--color-accent-notes` through `--color-accent-exam` for unit colors
 - `--color-primary`, `--color-background`, etc. for base theme
 
-```bash
-# Install Vercel CLI
-pnpm i -g vercel
-
 # Deploy
+
 vercel
-```
+
+````
 
 ### Docker
 
@@ -205,7 +203,7 @@ COPY . .
 RUN pnpm build
 EXPOSE 3000
 CMD ["pnpm", "start"]
-```
+````
 
 ```bash
 docker build -t os-exam-prep .
