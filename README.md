@@ -40,7 +40,7 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 - Final score breakdown by category
 - Review mode with explanations
 
-### 🎨 UI/UX Features
+### UI/UX Features
 
 - **Dark/Light mode** with system preference detection
 - **Responsive design** - works on desktop, tablet, mobile
