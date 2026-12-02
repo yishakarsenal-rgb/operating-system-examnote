@@ -185,10 +185,6 @@ CSS variables in `app/globals.css` control the color scheme:
 - `--color-accent-notes` through `--color-accent-exam` for unit colors
 - `--color-primary`, `--color-background`, etc. for base theme
 
-# Deploy
-
-vercel
-
 ## Contributing
 
 1. Fork the repository
