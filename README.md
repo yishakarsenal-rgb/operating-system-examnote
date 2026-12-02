@@ -32,7 +32,7 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 - Covers conceptual and applied topics
 - Unit-based organization
 
-### 🎯 Mock Exam
+### Mock Exam
 
 - **Timed exam simulation** (90 minutes)
 - Mixed question types (TF, MC, SA)
