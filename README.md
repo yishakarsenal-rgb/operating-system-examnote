@@ -11,7 +11,7 @@ A comprehensive, interactive study platform for Operating Systems final exam pre
 - Color-coded units for visual organization
 - Exam-ready condensed summaries
 
-### ✅ True/False Quiz
+### True/False Quiz
 
 - **35 Questions** covering all 7 units
 - Instant feedback with detailed explanations
