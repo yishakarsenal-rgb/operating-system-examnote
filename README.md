@@ -189,22 +189,6 @@ CSS variables in `app/globals.css` control the color scheme:
 
 vercel
 
-````
-
-### Docker
-
-```dockerfile
-# Dockerfile
-FROM node:20-alpine
-WORKDIR /app
-COPY package.json pnpm-lock.yaml ./
-RUN pnpm install --frozen-lockfile
-COPY . .
-RUN pnpm build
-EXPOSE 3000
-CMD ["pnpm", "start"]
-````
-
 ## Contributing
 
 1. Fork the repository
