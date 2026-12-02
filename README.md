@@ -205,11 +205,6 @@ EXPOSE 3000
 CMD ["pnpm", "start"]
 ````
 
-```bash
-docker build -t os-exam-prep .
-docker run -p 3000:3000 os-exam-prep
-```
-
 ## Contributing
 
 1. Fork the repository
